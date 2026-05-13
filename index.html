@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Custom CSS Shadow Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Custom CSS Shadow Generator</h1>
+      <p>Interaktif: buat, kombinasikan, dan copy kode <strong>box-shadow</strong> kompleks.</p>
+    </header>
+
+    <main>
+      <section class="controls">
+        <div class="presets">
+          <label>Presets:</label>
+          <select id="presetSelect">
+            <option value="">— Pilih preset —</option>
+            <option value="soft">Soft multi-shadow</option>
+            <option value="neumorphism">Neumorphism</option>
+            <option value="glow">Neon glow</option>
+            <option value="glass">Glass + inset</option>
+          </select>
+          <button id="addShadowBtn" class="btn">Tambah bayangan</button>
+        </div>
+
+        <div id="shadowList" class="shadow-list"></div>
+
+        <div class="actions">
+          <button id="copyBtn" class="btn primary">Copy CSS</button>
+          <button id="exportBtn" class="btn">Download CSS</button>
+        </div>
+      </section>
+
+      <section class="preview">
+        <div class="preview-inner">
+          <div id="box" class="box">Preview</div>
+          <label for="bgColor">Background:</label>
+          <input type="color" id="bgColor" value="#f0f0f3" />
+        </div>
+
+        <div class="code">
+          <label>Generated CSS</label>
+          <textarea id="cssOutput" readonly rows="6"></textarea>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Made for designers — copy-paste and tweak.</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
